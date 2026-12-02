@@ -239,11 +239,35 @@ main:has(> #work) {
   }
   .nav-toggle:is(:hover, :focus-visible) { color: #9e1b1e; }
   .nav-toggle:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  .top { position: relative; }
   .nav-links { flex: 0 0 100%; }
-  .nav-toggle[aria-expanded="false"]:not([hidden]) + .nav-links { display: none; }
+  .nav-toggle:not([hidden]) + .nav-links {
+    position: absolute;
+    z-index: 1;
+    inset: 100% 0 auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: .5rem 1rem;
+    background: var(--yellow);
+    border: 1px solid var(--ink);
+    box-shadow: 0 .5rem 1rem #0003;
+  }
+  .nav-toggle[aria-expanded="false"]:not([hidden]) + .nav-links {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-.375rem);
+    pointer-events: none;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .nav-toggle:not([hidden]) + .nav-links {
+      transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+    }
+  }
   .hero-mark { display: none; }
   .featured, .more { grid-template-columns: 1fr; }
   .about-layout { align-items: start; flex-direction: column; }
+  .about-layout img { width: 100%; }
 }
 .brand img { object-fit: contain; }
 
