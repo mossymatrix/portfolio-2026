@@ -278,3 +278,40 @@ main:has(> #work) {
   background: var(--stripe-red);
   color: #000;
 }
+
+.moto-demo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+.moto-demo .text-link { color: var(--yellow); }
+.moto-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: white;
+  color: #11233a;
+  text-decoration: none;
+}
+.moto-preview strong {
+  grid-column: 1 / -1;
+  padding: .6rem 1rem;
+  background: linear-gradient(115deg, #11233a 78%, #1871dd 78% 82%, #fff 82% 83%, #ff5926 83% 87%, #11233a 87%);
+  color: white;
+  font: italic 900 1.25rem/1.4 Arial, sans-serif;
+}
+.moto-preview span {
+  padding: .65rem;
+  text-align: center;
+  color: #11233a;
+  font-size: clamp(.8rem, 1.4vw, 1rem);
+  font-weight: 700;
+  border-bottom: .35rem solid #1871dd;
+}
+.moto-preview span:last-child { border-color: #ff5926; }
+.moto-preview img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; margin-bottom: .5rem; }
+@media (max-width: 44rem) {
+  .moto-demo { grid-template-columns: 1fr; gap: 0; padding-bottom: .5rem; }
+}
