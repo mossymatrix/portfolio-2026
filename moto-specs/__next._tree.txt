@@ -1,4 +1,4 @@
-:HL["/moto-specs/_next/static/chunks/162u486_b-31v.css","style"]
+:HL["/moto-specs/_next/static/chunks/0duuusvjwgt7u.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"mlA9qBhYVFK8aOS-trkSA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IGLKs37o_P0iMIWYaIQu9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
